@@ -10,7 +10,7 @@ Six optional mods for Ragnarok Offline that share one in-game settings menu. Ins
 | **Weather+** | Adds regional outdoor weather, including rain, snow, dust, and clouds. Use its tab to preview conditions and adjust effects. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-weather-plus#readme) |
 | **Textures+** | Adds adjustable relief shading and parallax. The optional art pack replaces world textures and includes rebuilt 2× sprites. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-textures-plus#readme) |
 | **Picture Controls+** | Adjusts exposure, contrast, saturation, and tone mapping for the game scene without recoloring the menus. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-picture-controls-plus#readme) |
-| **Light+** | Changes how sunlight, shadows, and indoor fixtures look across the day. See the module for features that require the optional Windows lighting bridge. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-light-plus#readme) |
+| **Light+** | Changes how sunlight, shadows, and indoor fixtures look across the day and night. Enables full realtime lightning. See the module for features that require the optional Windows lighting bridge. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-light-plus#readme) |
 | **Details+** | Adds rubble and two grass styles, and offers enhanced water with ripples, reflections, and refraction. | [Repository, showcase, and setup](https://github.com/hgdubbe/ragnarok-offline-details-plus#readme) |
 
 ## Install and open the controls
