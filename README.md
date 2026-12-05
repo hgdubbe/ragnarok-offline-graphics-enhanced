@@ -48,6 +48,7 @@ light:
 - add: on maps without artificial light sources: subtile, diffuse lightshafts from moon illuminating the scene to prevent 100% darkness
 
 general:
+- fix: walking or moving around with a pushcart equipped, it made movement sound. make it a toggle
 - add: indoor/outdoor lookup table: rAthenas table is often wrong and defaults to outdoor
 - rework: migrate prontera to https://github.com/d4rk5s/new-prontera (permission by d4rk5s (Author) granted)
 - rework: have critters, rubble, grass, light, weather use lookup table
