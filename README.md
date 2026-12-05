@@ -36,6 +36,8 @@ light:
 - player, npc, enemy sprites not respecting global lighting, only shadows, needs fix
 - give player and entities subtile light aura to highlight in dark envirnment
 - on maps without artificial light sources: subtile, diffuse lightshafts from moon illuminating the scene to prevent 100% darkness
+- terrain architecture: break up hard light borders between tiles, should fade into another to prevent chessboard look
+- border pass to prevent aliasing
 - workflows:
   - architecture outdoors: enhance mesh with modeled windows, enable light for windows at night done and proven to work (prontera)
   - props: inspect, decide what it is, how and where it emits light, choose corret emitter surface, add if required surface is missing, add  fitting light, add effect to enhance fidelity proven to work
