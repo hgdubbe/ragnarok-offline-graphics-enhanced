@@ -27,3 +27,25 @@ Four optional mods for Ragnarok Offline share one in-game settings menu. Install
 3. In game, press **Esc → Graphics Enhanced** and select the mod's tab. Each enabled suite mod adds its own tab to the same window.
 
 The GitHub repositories contain the source and showcases. Use the install ZIPs above rather than GitHub’s automatic source archives. GitHub source ZIPs are not necessarily ready-to-install mod ZIPs; follow each README for what to install. Textures+ ships as one split archive with both GRFs and the controls. The optional Light+ bridge is separate.
+
+## open
+
+light: 
+- snow layer on ground not respecting new lighting, always 100% brightness, needs fix
+- reflections in water using default lighting instead of modded lighting, needs fix
+- player, npc, enemy sprites not respecting global lighting, only shadows, needs fix
+- workflows:
+  - architecture outdoors: enhance mesh with modeled windows, enable light for windows at night done and proven to work (prontera)
+  - props: inspect, decide what it is, how and where it emits light, choose corret emitter surface, add if required surface is missing, add  fitting light, add effect to enhance fidelity proven to work
+  - architecture indoors: mostly windows, exists but not proven yet
+  - full world sweep when workflows work and i have 30 trillion tokens spare lol
+- add Will-o’-the-wisps in dark themed maps, erratic movement, moving fast from one place to another, then hovering there. approach player, then suddenly retreat by darting away. blueish-white electrical light.
+- add fireflies in normal themed maps, on grass. slowly hovering, calm movement, unbothered by player. mostly singular, sometimes gathering to little swarms, fade in and out. chemical green light.
+
+general:
+- migrate prontera to https://github.com/d4rk5s/new-prontera (permission by d4rk5s given)
+- indoor/outdoor lookup table: rAthenas table is often wrong and defaults to outdoor
+- have critters, rubble, grass, light, weather use lookup table
+- unification, simplification of menu: 
+  - instead of 5 sliders regulating night illuminiation, have 2: night brightness, stock light vs dynamic light.
+  - same for day
