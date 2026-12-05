@@ -54,3 +54,5 @@ general:
 - rework: unification, simplification of menu: 
   - instead of 5 sliders regulating night illuminiation, have 2: night brightness, stock light vs dynamic light.
   - same for day
+  - hide atomical settings behind adavanced section
+  - maybe a wizard guiding the player and showing the changes live ingame at matching locations/time/weather?
